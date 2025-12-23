@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://owlcarousel2.github.io/OwlCarousel2/assets/owlcarousel/assets/owl.carousel.min.css"
+        rel="stylesheet">
+    <link href="https://owlcarousel2.github.io/OwlCarousel2/assets/owlcarousel/assets/owl.theme.default.min.css"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+
+<body>
+
+    <div class="  iconFixedMobile">
+        <div class="iconborder">
+            <i class="fa-solid fa-envelope "></i>
+            Enquire Now
+        </div>
+        <div class="iconborder">
+            <i class="fa-brands fa-whatsapp "></i>
+            WhatsApp
+        </div>
+        <div class="iconborder">
+            <i class="fa-solid fa-phone "></i>
+            Call Now
+        </div>
+
+    </div>
+
+
+    <div class="iconFixed">
+        <i class="fa-solid fa-envelope"></i>
+        <i class="fa-brands fa-whatsapp"></i>
+        <i class="fa-solid fa-phone"></i>
+    </div>
+    <!-- enquiry model -->
+    <div class="modal fade" id="enmodal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="ModalLabel">Enquiry Form</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="formSection">
+                        <form action="">
+                            <input type="text" placeholder="Your Name*" class="mb-3 form-control">
+                            <input type="email" placeholder="Your Email*" class="mb-3 form-control">
+                            <input type="tel" placeholder="Your Number*" class="mb-3 form-control">
+                            <textarea name="" placeholder="Massage" id="" class="mb-3 form-control"></textarea>
+                        </form>
+                        <button>SEND MASSAGE</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- header mobile nav -->
+    <div class="offcanvas offcanvas-start " id="mobileMenu">
+        <div class="offcanvas-header p-0">
+            <h5 class="offcanvas-title" id="offcanvasExampleLabel">
+                <img src="images/imgi_7_logo-1.png" width="120" alt="">
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a href="Index.html" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about-us.html" class="nav-link active">ABOUT US</a>
+                </li>
+                <li class="nav-item">
+                    <a href="products.html" class="nav-link active">PRODUCTS</a>
+                </li>
+                <li class="nav-item">
+                    <a href="" class="nav-link active">BLOG</a>
+                </li>
+                <li class="nav-item">
+                    <a href="" class="nav-link active">CONTACT US</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+    <!-- header -->
+    <header class="container-fluid  bg-white p-0 px-lg-3">
+        <nav class="navbar navbar-expand-lg" >
+            <a href="#" class="navbar-brand">
+                <img src="images/imgi_7_logo-1.png" width="120" alt="">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end menu">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="Index.html" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about-us.html" class="nav-link active">ABOUT US</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="products.html" class="nav-link active">PRODUCTS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="" class="nav-link active">BLOG</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="" class="nav-link active">CONTACT US</a>
+                    </li>
+
+                </ul>
+                <button class="enquirybtn" data-bs-toggle="modal" data-bs-target="#enmodal">enquire now</button>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- hero section -->
+
+    <section class="container-fluid  p-0">
+        <div class="carousel slide mb-5" data-bs-ride="carousel" data-bs-interval="2000" id="bannerSection">
+            <div class="carousel-indicators d-md-none">
+                <button type="button" data-bs-target="#bannerSection" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#bannerSection" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#bannerSection" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class=" carousel-inner">
+                <div class="carousel-item active ">
+                    <img src="images/imgi_8_VENTILATION-PRODUCTS-updated.webp" class="img-fluid d-sm-block d-none w-100"
+                        alt="">
+                    <img src="images/imgi_9_VENTILATION-PRODUCTS-new-mobile.png" class="img-fluid d-sm-none d-block"
+                        alt="">
+                </div>
+
+                <div class="carousel-item ">
+                    <img src="images/imgi_10_Wiring-Accessories-updated.webp" class="img-fluid d-sm-block d-none w-100"
+                        alt="">
+                    <img src="images/imgi_11_Wiring-Accessories-new-mobile.png" class="img-fluid d-sm-none d-block"
+                        alt="">
+                </div>
+
+                <div class="carousel-item ">
+                    <img src="images/imgi_12_SOLACHEY-WIRES-updated.webp" class="img-fluid d-sm-block d-none w-100"
+                        alt="">
+                    <img src="images/imgi_13_wires-new-mobile.png" class="img-fluid d-sm-none d-block" alt="">
+                </div>
+            </div>
+            <button class="carousel-control-prev btnarrow" type="button" data-bs-target="#bannerSection"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next btnarrow" type="button" data-bs-target="#bannerSection"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- discover section -->
+    <section class="container-fluid discover-About">
+        <h2 class="text-center  discover my-5">Discover Solachey</h2>
+        <div class="container discovercontainer" data-aos="zoom-out">
+            <div class="row g-0">
+
+                <div class="col-lg-4 col-sm-6 ">
+                    <div id="discoverImg">
+                        <img src="images/imgi_20_HVAC-Products.png" alt="">
+                        <div id="discoverContent">
+                            <h5>HVAC Products</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-sm-6">
+                    <div id="discoverImg">
+                        <img src="images/imgi_21_Illumination-Light-sources_.png" alt="">
+                        <div id="discoverContent">
+                            <h5>
+                                Illumination &amp; Light sources
+                            </h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-sm-6">
+                    <div id="discoverImg">
+                        <img src="images/imgi_22_Led-Fixtures.png" alt="">
+                        <div id="discoverContent">
+                            <h5>
+                                LED FIXTURES
+                            </h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-sm-6">
+                    <div id="discoverImg">
+                        <img src="images/imgi_23_Ventilation-Products.png" alt="">
+                        <div id="discoverContent">
+                            <h5>
+                                Ventilation Products
+                            </h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-sm-6">
+                    <div id="discoverImg">
+                        <img src="images/imgi_24_Wires.png" alt="">
+                        <div id="discoverContent">
+                            <h5>
+                                Wires
+                            </h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-sm-6">
+                    <div id="discoverImg">
+                        <img src="images/imgi_25_Wiring-Accessories_.png" alt="">
+                        <div id="discoverContent">
+                            <h5>
+                                Wiring Accessories
+                            </h5>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+
+        </div>
+
+        <!-- about section -->
+        <div class="container">
+            <div class="row align-items-center mb-5">
+
+                <div class="col-sm-6">
+                    <div class="aboutImageSection" data-aos="fade-right">
+                        <img class="img-fluid"
+                            src="https://solachey.com/wp-content/uploads/2024/09/Solachey-Website-Design-2.pdf-image-008.jpg"
+                            alt="">
+                    </div>
+                </div>
+                <div class="col-sm-6 " data-aos="fade-left">
+                    <div>
+                        <h2 class=" mb-3 about">About</h2>
+                        <p class="mb-4 aboutcontent">
+                            Solachey is a leading brand in the USA, specializing in modern lighting, illumination
+                            solutions, and HVAC supplies. We proudly serve both trade and contract professionals, as
+                            well as everyday consumers, delivering high-quality, innovative products that meet
+                            diverse
+                            needs. We are driven and passionate to meet the customer’s lighting and space
+                            conditioning
+                            requirements.
+                        </p>
+                        <p class="mb-4 aboutcontent">
+                            From energy-efficient lighting to advanced HVAC systems, Solachey offers a unique mix of
+                            modern solutions, including exclusive pieces that can only be found with us. With a
+                            focus on
+                            quality and innovation, we are dedicated to inspiring and transforming spaces through
+                            superior design and technology.
+                        </p>
+                        <button class="viewbtn">view more</button>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+
+        <!-- Testimonial -->
+
+        <div class="container">
+            <h2 class="text-center  Testimonial">Testimonial</h2>
+            <div class="row row-gap-sm-4 mb-5">
+                <div class="col-12" data-aos="fade-up" data-aos-anchor-placement="top-center">
+                    <div class="owl-carousel owl-theme" id="review">
+                        <div class="item">
+
+                            <div class="Testimonialcontent">
+                                <p>
+                                    “Solachey’s LED lighting has been an incredible asset for our company. The
+                                    efficiency and
+                                    high-quality lighting have reduced our energy usage considerably, and the sleek
+                                    design has
+                                    improved the look of our office spaces. We’ve also been impressed by the
+                                    performance of
+                                    their HVAC systems, which maintain comfortable temperatures with lower energy
+                                    consumption.
+                                    Solachey’s products are truly a game changer for businesses looking to reduce
+                                    costs while
+                                    staying environmentally conscious.”
+                                </p>
+
+                                <div>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                </div>
+                                <h6>
+                                    Fatima Zayed
+                                </h6>
+                            </div>
+
+
+                        </div>
+
+                        <div class="item">
+                            <div class="Testimonialcontent">
+                                <p>
+                                    “Solachey’s LED lighting has been an incredible asset for our company. The
+                                    efficiency and
+                                    high-quality lighting have reduced our energy usage considerably, and the sleek
+                                    design has
+                                    improved the look of our office spaces. We’ve also been impressed by the
+                                    performance of
+                                    their HVAC systems, which maintain comfortable temperatures with lower energy
+                                    consumption.
+                                    Solachey’s products are truly a game changer for businesses looking to reduce
+                                    costs while
+                                    staying environmentally conscious.”
+                                </p>
+
+                                <div>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                </div>
+                                <h6>
+                                    Fatima Zayed
+                                </h6>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="Testimonialcontent">
+                                <p>
+                                    “Solachey’s LED lighting has been an incredible asset for our company. The
+                                    efficiency and
+                                    high-quality lighting have reduced our energy usage considerably, and the sleek
+                                    design has
+                                    improved the look of our office spaces. We’ve also been impressed by the
+                                    performance of
+                                    their HVAC systems, which maintain comfortable temperatures with lower energy
+                                    consumption.
+                                    Solachey’s products are truly a game changer for businesses looking to reduce
+                                    costs while
+                                    staying environmentally conscious.”
+                                </p>
+
+                                <div>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                </div>
+                                <h6>
+                                    Fatima Zayed
+                                </h6>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="Testimonialcontent">
+                                <p>
+                                    “Solachey’s LED lighting has been an incredible asset for our company. The
+                                    efficiency and
+                                    high-quality lighting have reduced our energy usage considerably, and the sleek
+                                    design has
+                                    improved the look of our office spaces. We’ve also been impressed by the
+                                    performance of
+                                    their HVAC systems, which maintain comfortable temperatures with lower energy
+                                    consumption.
+                                    Solachey’s products are truly a game changer for businesses looking to reduce
+                                    costs while
+                                    staying environmentally conscious.”
+                                </p>
+
+                                <div>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                </div>
+                                <h6>
+                                    Fatima Zayed
+                                </h6>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="Testimonialcontent">
+                                <p>
+                                    “Solachey’s LED lighting has been an incredible asset for our company. The
+                                    efficiency and
+                                    high-quality lighting have reduced our energy usage considerably, and the sleek
+                                    design has
+                                    improved the look of our office spaces. We’ve also been impressed by the
+                                    performance of
+                                    their HVAC systems, which maintain comfortable temperatures with lower energy
+                                    consumption.
+                                    Solachey’s products are truly a game changer for businesses looking to reduce
+                                    costs while
+                                    staying environmentally conscious.”
+                                </p>
+
+                                <div>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                </div>
+                                <h6>
+                                    Fatima Zayed
+                                </h6>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="Testimonialcontent">
+                                <p>
+                                    “Solachey’s LED lighting has been an incredible asset for our company. The
+                                    efficiency and
+                                    high-quality lighting have reduced our energy usage considerably, and the sleek
+                                    design has
+                                    improved the look of our office spaces. We’ve also been impressed by the
+                                    performance of
+                                    their HVAC systems, which maintain comfortable temperatures with lower energy
+                                    consumption.
+                                    Solachey’s products are truly a game changer for businesses looking to reduce
+                                    costs while
+                                    staying environmentally conscious.”
+                                </p>
+
+                                <div>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                </div>
+                                <h6>
+                                    Fatima Zayed
+                                </h6>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="Testimonialcontent">
+                                <p>
+                                    “Solachey’s LED lighting has been an incredible asset for our company. The
+                                    efficiency and
+                                    high-quality lighting have reduced our energy usage considerably, and the sleek
+                                    design has
+                                    improved the look of our office spaces. We’ve also been impressed by the
+                                    performance of
+                                    their HVAC systems, which maintain comfortable temperatures with lower energy
+                                    consumption.
+                                    Solachey’s products are truly a game changer for businesses looking to reduce
+                                    costs while
+                                    staying environmentally conscious.”
+                                </p>
+
+                                <div>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                </div>
+                                <h6>
+                                    Fatima Zayed
+                                </h6>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="Testimonialcontent">
+                                <p>
+                                    “Solachey’s LED lighting has been an incredible asset for our company. The
+                                    efficiency and
+                                    high-quality lighting have reduced our energy usage considerably, and the sleek
+                                    design has
+                                    improved the look of our office spaces. We’ve also been impressed by the
+                                    performance of
+                                    their HVAC systems, which maintain comfortable temperatures with lower energy
+                                    consumption.
+                                    Solachey’s products are truly a game changer for businesses looking to reduce
+                                    costs while
+                                    staying environmentally conscious.”
+                                </p>
+
+                                <div>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                </div>
+                                <h6>
+                                    Fatima Zayed
+                                </h6>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="Testimonialcontent">
+                                <p>
+                                    “Solachey’s LED lighting has been an incredible asset for our company. The
+                                    efficiency and
+                                    high-quality lighting have reduced our energy usage considerably, and the sleek
+                                    design has
+                                    improved the look of our office spaces. We’ve also been impressed by the
+                                    performance of
+                                    their HVAC systems, which maintain comfortable temperatures with lower energy
+                                    consumption.
+                                    Solachey’s products are truly a game changer for businesses looking to reduce
+                                    costs while
+                                    staying environmentally conscious.”
+                                </p>
+
+                                <div>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                </div>
+                                <h6>
+                                    Fatima Zayed
+                                </h6>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="Testimonialcontent">
+                                <p>
+                                    “Solachey’s LED lighting has been an incredible asset for our company. The
+                                    efficiency and
+                                    high-quality lighting have reduced our energy usage considerably, and the sleek
+                                    design has
+                                    improved the look of our office spaces. We’ve also been impressed by the
+                                    performance of
+                                    their HVAC systems, which maintain comfortable temperatures with lower energy
+                                    consumption.
+                                    Solachey’s products are truly a game changer for businesses looking to reduce
+                                    costs while
+                                    staying environmentally conscious.”
+                                </p>
+
+                                <div>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                    <i class="fa-regular fa-star" style="color: #FFD43B;"></i>
+                                </div>
+                                <h6>
+                                    Fatima Zayed
+                                </h6>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- fan Section -->
+    <section class="container-fluid py-0 mb-5 fanBgImg" data-aos="flip-left">
+        <div class="FanImg">
+            <div class="innerFan">
+                <h5>DEAL OF THE WEEK</h5>
+                <h2>WALL FAN</h2>
+                <p class="p-0">Powerful 18" fan with 3-speed control, 1400 RPM copper motor
+                    and wide 90° oscillation. Adjustable head (22°–45°) for targeted cooling.
+                    Durable powder-coated body—perfect for homes, kitchens, and offices.</p>
+
+                <button class="text-uppercase " id="fanBtn">enquiry now</button>
+            </div>
+        </div>
+
+    </section>
+
+
+
+    <!-- Read Our Blog -->
+
+    <section class="container-fluid  container-xl container-sm container ">
+
+        <h3 class="text-center readHeading">Read Our Blog</h3>
+        <h2 class="text-center mb-5 latestHeading">Our Latest Post</h2>
+        <div class=" container row row-gap-lg-3 mb-5">
+            <div class="col-lg-3 col-sm-6 col-12 mb-3  " data-aos="fade-right">
+                <div>
+                    <div class="card " style="width: 18rem;">
+                        <img src="https://solachey.com/wp-content/uploads/2025/02/Proactive-AC-Maintenance-for-Workplace-400x700-1.png"
+                            class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Avoid Costly Breakdowns: Proacti</h5>
+                            <p class="card-text">
+                                In commercial environments, an efficiently operating air conditioning (AC) system is
+                                essential
+                                for maintaining optimal working conditions and productivity. However
+                            </p>
+                            <a href="#" class="text-success">
+                                Continue reading
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col-lg-3 col-sm-6 col-12 mb-3 " data-aos="fade-right">
+                <div>
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/imgi_4_heavy-duty-fans-400x700-1.webp" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title mt-4">Avoid Costly Breakdowns: Proacti</h5>
+                            <p class="card-text">
+                                In commercial environments, an efficiently operating air conditioning (AC) system is
+                                essential
+                                for maintaining optimal working conditions and productivity. However
+                            </p>
+                            <a href="#" class="text-success">
+                                Continue reading
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col-lg-3 col-sm-6 col-12 mb-3" data-aos="fade-left">
+                <div>
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/imgi_5_modren-home-lighting-400x700-1.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title mt-4">Avoid Costly Breakdowns: Proacti</h5>
+                            <p class="card-text">
+                                In commercial environments, an efficiently operating air conditioning (AC) system is
+                                essential
+                                for maintaining optimal working conditions and productivity. However
+                            </p>
+                            <a href="#" class="text-success">
+                                Continue reading
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col-lg-3 col-sm-6 col-12 mb-3" data-aos="fade-left">
+                <div>
+                    <div class="card" id style="width: 18rem;">
+                        <img src="images/imgi_6_role-of-HVAC_-400x700-1.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title mt-4">Avoid Costly Breakdowns: Proacti</h5>
+                            <p class="card-text">
+                                In commercial environments, an efficiently operating air conditioning (AC) system is
+                                essential
+                                for maintaining optimal working conditions and productivity. However
+                            </p>
+                            <a href="#" class="text-success">
+                                Continue reading
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="container-fluid py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-sm-6">
+                    <div class="socialmedia">
+                        <figure>
+                            <img class="img-fluid" src="images/imgi_7_logo-1.png" width="150px" alt="">
+                        </figure>
+                        <p>Transform Your Space with Solachey!</p>
+                        <h6>Social Media:</h6>
+                        <div class="mt-4">
+                            <i class="fa-brands fa-facebook-f" style="color: #58b94b;"></i>
+                            <i class="fa-brands fa-instagram" style="color: #58b94b;"></i>
+                            <i class="fa-brands fa-youtube" style="color: #58b94b;"></i>
+                            <i class="fa-brands fa-linkedin" style="color: #58b94b;"></i>
+                        </div>
+
+
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-sm-6">
+                    <div class="addressColum">
+                        <h6 class="mb-4">Address</h6>
+                        <p class="mb-4">18 St, Shuwaikh Industrial Kuwait</p>
+                        <h5 class="mb-4">Working Hours – </h5>
+
+                        <div>
+                            <h5 class="">Shuwaikh – Kuwait</h5>
+                            <p>
+                                Saturday – Thursday: 8:00 AM –
+                                1:30 PM, 3:30 PM – 8:00 PM,
+                                Friday: Closed
+                            </p>
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-3 col-sm-4 me-auto">
+                    <div class="catogeries">
+                        <h6>CATEGORIES</h6>
+                        <ul class="">
+                            <li>HVAC Products</li>
+                            <li>Illumination & Light sources</li>
+                            <li>LED FIXTURES</li>
+                            <li>Ventilation Products</li>
+                            <li>Wires</li>
+                            <li>Wiring Accessories</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-sm-6">
+                    <div class="formSection">
+                        <h6 class="mb-4">Enquire Now</h6>
+                        <form action="">
+                            <input type="text" placeholder="Your Name*" class="mb-3 form-control">
+                            <input type="email" placeholder="Your Email*" class="mb-3 form-control">
+                            <input type="tel" placeholder="Your Number*" class="mb-3 form-control">
+                            <textarea name="" placeholder="Massage" id="" class="mb-3 form-control"></textarea>
+                        </form>
+                        <button>SEND MASSAGE</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://owlcarousel2.github.io/OwlCarousel2/assets/owlcarousel/owl.carousel.js">
+</script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script>
+
+</html>

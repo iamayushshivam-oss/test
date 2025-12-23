@@ -1,0 +1,46 @@
+@media (max-width:575px) {
+
+    .iconFixed{
+        display: none;
+    }
+   .iconFixedMobile{
+    display: flex;
+    align-items: center;
+    position: fixed;
+    bottom: 0px;
+    width: 100%;
+    background-color: #008000;
+    text-align: center;
+    z-index: 2;
+   }
+   .iconborder{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    border-radius: 8px 8px 0px 0px ;
+    height: 40px;
+   }
+
+   /* fan section */
+   .fanBgImg {
+    background-image: url("../images/imgi_29_wall-fan-Promotional-Offer-Banner-mobile-version-without-text.webp");
+  }
+  .innerFan>h2{
+    font-size: 25px;
+    text-align: start;
+    
+  }
+  .innerFan {
+    text-align: justify;
+    color: white;
+    padding-bottom: 330px;
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+  .innerFan>p{
+    line-height: 17px;
+  }
+
+}
